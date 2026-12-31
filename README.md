@@ -77,3 +77,12 @@ You do not need to buy a domain before building or previewing the site.
 ## Notes
 
 This is a front-end website starter, not a complete e-commerce system. It does not include online payment, inventory, customer login, a database or a content management system. The sample brand and contact details are placeholders and must be replaced before publication.
+
+My First Website Project
+
+Products:
+- Hydraulic Fittings
+- PET Strapping
+- HDPE Ground Protection Mats
+
+Website management started with GitHub Desktop.
